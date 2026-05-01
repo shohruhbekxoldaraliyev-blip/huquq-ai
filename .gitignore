@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+
+# Environment variables — HECH QACHON COMMIT QILMA!
+.env
+.env.local
+.env.*.local
+
+# ChromaDB (lokal indeks — server ishga tushganda qayta indekslanadi)
+chroma_db/
+backend/chroma_db/
+
+# Node / Frontend
+node_modules/
+dist/
+build/
+.vite/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+npm-debug.log*
+
+# HuggingFace cache (lokal test paytida)
+.cache/
+
+# PyInstaller (oldingi loyihangizdan qolgan)
+*.spec
+build/
+dist/

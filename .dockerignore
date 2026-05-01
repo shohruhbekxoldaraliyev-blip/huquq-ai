@@ -1,0 +1,35 @@
+# Git
+.git/
+.gitignore
+.gitattributes
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+venv/
+env/
+.venv/
+
+# Frontend build artifacts (Docker o'zi build qiladi)
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# ChromaDB (qayta indekslanadi)
+backend/chroma_db/
+chroma_db/
+
+# Environment
+.env
+.env.*
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Documentation / readme (build'ga kerakmas)
+*.md
+!README.md
